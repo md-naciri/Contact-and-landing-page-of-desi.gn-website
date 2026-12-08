@@ -1,17 +1,18 @@
-# Brief 4 : Contact and landing page of desi.gn website [link](https://md-naciri.github.io/Brief-4/)
+# Design agency landing page
 
+Home page and contact page for desi.gn, a design agency website, built from a mockup.
 
-> ### Contexte
->> Vous êtes un développeur polyvalent travaillant dans une agence de communication. On vous a donné les tâches suivantes :
->> - Intégrer une page d'accueil du site desi.gn dont on vous a fourni la maquette.
->> - Réaliser et intégrer le désigne de la page contact du site.
+## What's inside
 
-> ### Compétences requises :
->> - Maquetter une application niveau 1.
->> - Réaliser une interface utilisateur web statique et adaptable niveau 1.
+- Landing page integrated from the mockup
+- Pricing page
+- Contact page designed to match the site's visual identity
+- Desktop and mobile layouts
 
-> ### Critères de performance
->> - Pages en version Desktop et Mobile.
->> - Pas de problème d'accessibilité.
->> - Le désigne de la page contact respect la charte graphique de la page d’accueil.
->> - Les Deadlines sont bien respectés.
+## Stack
+
+HTML, CSS.
+
+## Run it
+
+Open `index.html` in a browser.
